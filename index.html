@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>打印机使用说明</title>
+<meta name="description" content="必须连上这个 Wi-Fi 才能打印。手机流量、宿舍网络、其他 Wi-Fi 都不行。">
+<style>
+:root{
+  --bg:#eef1f5; --fg:#1f2328; --muted:#5b6573; --line:#e3e7ec;
+  --accent:#1a56db; --code-bg:#f4f6f8; --note-bg:#f0f6ff; --note-line:#1a56db;
+  --warn-bg:#fff9e8; --warn-line:#e0a800;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--bg);color:var(--fg);
+  font:16px/1.78 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",
+       "Hiragino Sans GB","Microsoft YaHei",sans-serif;
+}
+.page{max-width:900px;margin:0 auto;padding:36px 28px 56px;background:#fff;
+  min-height:100vh;box-shadow:0 0 0 1px var(--line)}
+h1,h2,h3,h4{line-height:1.35;font-weight:700;margin:1.6em 0 .6em}
+h1{font-size:1.9em;margin-top:0;padding-bottom:.4em;border-bottom:2px solid var(--line)}
+h2{font-size:1.35em;padding-bottom:.3em;border-bottom:1px solid var(--line)}
+h3{font-size:1.12em}
+h4{font-size:1em;color:var(--muted)}
+p{margin:.7em 0}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+ul,ol{padding-left:1.6em;margin:.6em 0}
+li{margin:.28em 0}
+code{
+  font:.9em/1.5 "Cascadia Mono",Consolas,"Liberation Mono",monospace;
+  background:var(--code-bg);padding:.14em .38em;border-radius:4px;
+  border:1px solid var(--line);word-break:break-word;
+}
+pre{
+  background:#1f242b;color:#e6edf3;padding:14px 16px;border-radius:8px;
+  overflow-x:auto;line-height:1.55;font-size:.88em;
+}
+pre code{background:none;border:0;padding:0;color:inherit;font-size:1em}
+blockquote{
+  margin:1em 0;padding:.6em 1em;border-left:4px solid var(--note-line);
+  background:var(--note-bg);border-radius:0 6px 6px 0;color:#243b53;
+}
+blockquote p{margin:.3em 0}
+table{
+  border-collapse:collapse;width:100%;margin:1em 0;font-size:.94em;
+  display:block;overflow-x:auto;white-space:nowrap;
+}
+th,td{border:1px solid var(--line);padding:8px 12px;text-align:left}
+th{background:#f6f8fa;font-weight:600}
+tr:nth-child(even) td{background:#fbfcfd}
+hr{border:0;border-top:1px solid var(--line);margin:2em 0}
+img{max-width:100%;height:auto;border-radius:6px}
+.foot{max-width:900px;margin:0 auto;padding:18px 28px 40px;color:var(--muted);
+  font-size:.85em;text-align:center}
+.tag{display:inline-block;font-size:.78em;padding:2px 8px;border-radius:999px;
+  background:var(--note-bg);color:var(--accent);margin-left:10px;vertical-align:middle}
+@media (max-width:640px){
+  .page{padding:22px 16px 40px;box-shadow:none}
+  h1{font-size:1.5em}
+  body{font-size:15px}
+}
+@media print{
+  body{background:#fff}
+  .page{box-shadow:none;max-width:none;padding:0}
+  a{color:inherit;text-decoration:underline}
+  pre{background:#f4f6f8;color:#111;border:1px solid var(--line)}
+}
+</style>
+</head>
+<body>
+<main class="page">
+<h1 id="_1">打印机使用说明</h1>
+<p><strong>HP Laser MFP 136a</strong> ｜ 网络共享器 CM428 ｜ <code>192.168.1.101:9100</code></p>
+<blockquote>
+<p>打印前先做三件事：连上 Wi-Fi <strong>TP-LINK_23B8</strong> → 添加打印机 → <strong>把 PDF 改成英文名</strong>。</p>
+</blockquote>
+<h2 id="_2">一、连接网络</h2>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wi-Fi 名称</td>
+<td><strong>TP-LINK_23B8</strong></td>
+</tr>
+<tr>
+<td>上网认证页</td>
+<td>http://10.80.128.2</td>
+</tr>
+<tr>
+<td>路由器管理</td>
+<td>http://tplogin.cn（或 http://192.168.1.1）</td>
+</tr>
+<tr>
+<td>Wi-Fi 密码</td>
+<td>见打印机旁的标签，或询问管理员</td>
+</tr>
+</tbody>
+</table>
+<p>必须连上这个 Wi-Fi 才能打印。手机流量、宿舍网络、其他 Wi-Fi 都不行。</p>
+<h2 id="windows">二、添加打印机（Windows）</h2>
+<table>
+<thead>
+<tr>
+<th>参数</th>
+<th>值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>打印机 IP</td>
+<td><code>192.168.1.101</code></td>
+</tr>
+<tr>
+<td>端口</td>
+<td><code>9100</code></td>
+</tr>
+<tr>
+<td>协议</td>
+<td><code>RAW</code></td>
+</tr>
+<tr>
+<td>驱动</td>
+<td>HP Laser MFP 131 133 135-138</td>
+</tr>
+<tr>
+<td>设备型号</td>
+<td>HP Laser MFP 136a</td>
+</tr>
+</tbody>
+</table>
+<p>步骤：</p>
+<ol>
+<li>设置 → 蓝牙和其他设备 → 打印机和扫描仪</li>
+<li>添加设备 → 手动添加 → 使用 IP 地址添加</li>
+<li>IP 填 <code>192.168.1.101</code>，端口 <code>9100</code>，协议选 <strong>RAW</strong></li>
+<li>驱动选 <strong>HP Laser MFP 131 133 135-138</strong></li>
+</ol>
+<blockquote>
+<p>不要选 "Microsoft IPP Class Driver" 或 "Generic / Text Only"，会把 PDF 原样发过去，打印出来是乱码。</p>
+</blockquote>
+<h2 id="_3">三、打印须知</h2>
+<ul>
+<li><strong>文件必须改成英文名</strong>：中文文件名会让打印机乱码或报 <code>SPL ERROR</code>。</li>
+<li><strong>双面打印</strong>：打完第一面后，要按打印机上<strong>带菱形图案的按键</strong>，才会开始打印反面，否则会一直等。</li>
+<li><strong>一次只发一个文件</strong>：等纸出完再发下一个，共享器只接受一个连接。</li>
+<li>大文件建议单面打印，或拆成两次（奇数页 / 偶数页）。</li>
+</ul>
+<h2 id="_4">四、常见问题</h2>
+<h3 id="pjl-12345x">打出一堆 <code>@PJL</code>、<code>%-12345X</code> 之类的字符</h3>
+<p>驱动没有把 PDF 转成打印机语言。检查驱动是不是 <strong>HP Laser MFP 131 133 135-138</strong>。</p>
+<h3 id="spl-error-including-corrupted-data"><code>SPL ERROR - INCLUDING CORRUPTED DATA</code></h3>
+<p>数据在传输途中被截断，多见于双面打印。处理：</p>
+<ol>
+<li>改成单面打印，或分两次打印（先奇数页，再偶数页）；</li>
+<li>打印机断电重启。</li>
+</ol>
+<h3 id="_5">队列一直显示"正在打印"，打印机没反应</h3>
+<p>共享器被上一个失败的作业占住了连接，按下面「常用命令」清空队列，再给打印机和盒子断电重启。</p>
+<p>断电顺序：<strong>先关打印机 → 关盒子 → 等 10 秒 → 开盒子 → 开打印机</strong>。</p>
+<h3 id="_6">打印机面板显示"准备复印"</h3>
+<p>这是正常待机画面，不是故障。直接发送打印任务即可。</p>
+<h2 id="_7">五、常用命令</h2>
+<p>管理员身份打开 PowerShell：</p>
+<p><strong>清空打印队列</strong></p>
+<pre><code class="language-powershell">Get-PrintJob -PrinterName 'HP Laser MFP 131 133 135-138' | Remove-PrintJob
+
+# 卡在“正在删除”时，强制清空（会清掉所有打印任务）
+Stop-Service Spooler -Force
+Remove-Item C:\Windows\System32\spool\PRINTERS\* -Force -ErrorAction SilentlyContinue
+Start-Service Spooler
+</code></pre>
+<p><strong>检查共享器连接</strong></p>
+<pre><code class="language-powershell">Get-NetTCPConnection -RemotePort 9100
+Test-NetConnection 192.168.1.101 -Port 9100
+</code></pre>
+<p>正常情况下 <code>TcpTestSucceeded : True</code>，且没有长期挂着的 <code>Established</code> 连接。</p>
+<h2 id="_8">六、设备信息</h2>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>打印机</td>
+<td>HP Laser MFP 136a</td>
+</tr>
+<tr>
+<td>网络共享器</td>
+<td>绿联 CM428（单口 USB，仅支持 RAW）</td>
+</tr>
+<tr>
+<td>打印地址</td>
+<td>192.168.1.101:9100</td>
+</tr>
+<tr>
+<td>双面</td>
+<td>手动，需按菱形键</td>
+</tr>
+<tr>
+<td>扫描</td>
+<td>不支持网络扫描，需 USB 直连</td>
+</tr>
+</tbody>
+</table>
+<p>有问题请联系管理员。</p>
+</main>
+<footer class="foot">
+  <p>文档最后更新：2026-11-25</p>
+</footer>
+</body>
+</html>
