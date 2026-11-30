@@ -1,12 +1,12 @@
 <!DOCTYPE html>
+<!-- 由 build.py 生成：内容改 doc.md，样式改 style.css，不要直接改这个文件 -->
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>打印机使用说明</title>
-<meta name="description" content="必须连上这个 Wi-Fi 才能打印。手机流量、宿舍网络、其他 Wi-Fi 都不行。">
-<style>
-:root{
+<meta name="description" content="HP Laser MFP 136a ｜ 网络共享器 CM428 ｜ 192.168.1.101:9100">
+<style>:root{
   --bg:#eef1f5; --fg:#1f2328; --muted:#5b6573; --line:#e3e7ec;
   --accent:#1a56db; --code-bg:#f4f6f8; --note-bg:#f0f6ff; --note-line:#1a56db;
   --warn-bg:#fff9e8; --warn-line:#e0a800;
@@ -45,6 +45,11 @@ blockquote{
   background:var(--note-bg);border-radius:0 6px 6px 0;color:#243b53;
 }
 blockquote p{margin:.3em 0}
+.callout{
+  margin:1.1em 0;padding:12px 16px;border-radius:8px;
+  border-left:4px solid var(--accent);background:var(--note-bg);color:#243b53;
+}
+.callout.warn{border-left-color:var(--warn-line);background:var(--warn-bg);color:#5c4600}
 table{
   border-collapse:collapse;width:100%;margin:1em 0;font-size:.94em;
   display:block;overflow-x:auto;white-space:nowrap;
@@ -78,6 +83,10 @@ img{max-width:100%;height:auto;border-radius:6px}
 <blockquote>
 <p>打印前先做三件事：连上 Wi-Fi <strong>TP-LINK_23B8</strong> → 添加打印机 → <strong>把 PDF 改成英文名</strong>。</p>
 </blockquote>
+<div class="callout warn">
+  <b>文件只有一页时，不要选择双面打印。</b>
+</div>
+
 <h2 id="_2">一、连接网络</h2>
 <table>
 <thead>
@@ -151,6 +160,7 @@ img{max-width:100%;height:auto;border-radius:6px}
 <ul>
 <li><strong>文件必须改成英文名</strong>：中文文件名会让打印机乱码或报 <code>SPL ERROR</code>。</li>
 <li><strong>双面打印</strong>：打完第一面后，要按打印机上<strong>带菱形图案的按键</strong>，才会开始打印反面，否则会一直等。</li>
+<li><strong>只有一页的文件不要选双面打印</strong>：选双面会让打印机停在“等第二面”，白等一张纸。</li>
 <li><strong>一次只发一个文件</strong>：等纸出完再发下一个，共享器只接受一个连接。</li>
 <li>大文件建议单面打印，或拆成两次（奇数页 / 偶数页）。</li>
 </ul>
@@ -215,9 +225,13 @@ Test-NetConnection 192.168.1.101 -Port 9100
 </tbody>
 </table>
 <p>有问题请联系管理员。</p>
+<hr>
+<h2 id="_9">关于本页</h2>
+<p>本页的源文件与更新记录在 GitHub：<strong><a href="https://github.com/cherno725/printer">github.com/cherno725/printer</a></strong></p>
+<p>发现错误或有补充，欢迎在仓库里提 Issue。</p>
 </main>
 <footer class="foot">
-  <p>文档最后更新：2026-11-25</p>
+  <p>文档最后更新：2026-11-30</p>
 </footer>
 </body>
 </html>
